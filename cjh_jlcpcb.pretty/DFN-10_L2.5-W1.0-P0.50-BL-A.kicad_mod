@@ -255,7 +255,7 @@
 		(uuid "1eeb331a-b103-4f1b-90b0-6f0c52fd9397")
 	)
 	(embedded_fonts no)
-	(model "cjh_jlcpcb.3dshapes/DFN-10_L2.5-W1.0-P0.50-BL-A.wrl"
+	(model "../cjh_jlcpcb.3dshapes/DFN-10_L2.5-W1.0-P0.50-BL-A.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

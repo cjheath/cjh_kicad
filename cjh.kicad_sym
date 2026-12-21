@@ -294,7 +294,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin tri_state line
 				(at -19.05 -13.97 0)
 				(length 7.62)
 				(name "T_DO"
