@@ -315,7 +315,7 @@
 		(remove_unused_layers no)
 		(uuid "77a38282-4978-4380-8187-536fa3212900")
 	)
-	(pad "15CS" thru_hole rect
+	(pad "18" thru_hole rect
 		(at 72.93 12.31)
 		(size 2.25 1.7272)
 		(drill 1.016)
@@ -323,7 +323,7 @@
 		(remove_unused_layers no)
 		(uuid "c836d478-71c9-417d-85e3-a960d887e6cb")
 	)
-	(pad "16MOSI" thru_hole oval
+	(pad "17" thru_hole oval
 		(at 72.93 14.85)
 		(size 2.25 1.7272)
 		(drill 1.016)
@@ -331,7 +331,7 @@
 		(remove_unused_layers no)
 		(uuid "71ec62d5-9f0c-49c6-9426-e7c50a52cfa8")
 	)
-	(pad "17MISO" thru_hole oval
+	(pad "16" thru_hole oval
 		(at 72.93 17.39)
 		(size 2.25 1.7272)
 		(drill 1.016)
@@ -339,7 +339,7 @@
 		(remove_unused_layers no)
 		(uuid "5192c218-7cca-44b3-b257-bfa7a9aae221")
 	)
-	(pad "18SCK" thru_hole oval
+	(pad "15" thru_hole oval
 		(at 72.93 19.93)
 		(size 2.25 1.7272)
 		(drill 1.016)
